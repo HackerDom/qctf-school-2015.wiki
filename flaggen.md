@@ -16,7 +16,7 @@
 
 В результате получаем какую-то такую кодину:
 
-    Console.Write(Enumerable.Range(20, 4).Select(Fib).ForEach(i => builder.Append(i.ToString("X"))));
+    Enumerable.Range(20, 4).Select(Fib).ForEach(i => builder.Append(i.ToString("X")));
 
 # Ответ
 **QCTF1A6D2AC2452F6FF1**
